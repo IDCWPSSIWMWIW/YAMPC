@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 👋🧩 Morphe Patches template
 
 Template repository for Morphe Patches.
@@ -148,3 +149,7 @@ See the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation
 ## 📜 License
 
 UserXYZ Patches are licensed under the [GNU General Public License v3.0](LICENSE)
+=======
+# YAMPC
+Yet Another Morphe Patch Collection
+>>>>>>> ddd9440cccc21ab7d742b1485c2ffd4b702414b510231315379a399865f8eeca
